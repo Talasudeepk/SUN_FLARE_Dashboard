@@ -2,6 +2,7 @@ import { useState, useCallback } from "react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
 import { Maximize2, Minimize2, RefreshCw, ZoomIn, ZoomOut, Target, X } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
+import solarIllustration from "./figma/solar-illustration.svg";
 
 const WAVELENGTHS = [
   { label: "193 Å", color: "#22d3ee", desc: "Corona / Fe XII" },
@@ -109,7 +110,7 @@ export function SunViewer() {
           style={{ transform: `scale(${zoom})`, transformOrigin: "center center" }}
         >
           <ImageWithFallback
-            src="https://images.unsplash.com/photo-1614642264762-d0a3b8bf3700?auto=format&fit=crop&q=80&w=900"
+            src={solarIllustration}
             alt="SDO/AIA live solar image"
             className="w-full h-full object-cover"
             style={{ filter: `hue-rotate(${wavelength * 60}deg) saturate(1.4) brightness(${refreshing ? 0.4 : 1})`, transition: "filter 0.4s" }}

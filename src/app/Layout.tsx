@@ -123,7 +123,7 @@ export function Layout() {
         >
           <div className="flex items-center gap-4">
             <span className="text-base font-black tracking-tighter uppercase italic select-none">
-              Helios<span style={{ color: "#22d3ee" }}>Monitor</span>
+              Aurora<span style={{ color: "#22d3ee" }}>Net</span>
             </span>
             <div className="h-3 w-px bg-white/10" />
             <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase text-slate-500">
